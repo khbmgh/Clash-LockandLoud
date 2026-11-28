@@ -4,7 +4,7 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 8 - 1155
+  - name: socks 1 - 1140
     type: socks5
     server: 59.11.209.162
     port: 1080
@@ -13,4 +13,4 @@ proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 8 - 1155
+      - socks 1 - 1140
