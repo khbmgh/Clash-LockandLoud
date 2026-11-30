@@ -4,7 +4,7 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 3 - 1128
+  - name: socks 3 - 1137
     type: socks5
     server: 87.84.49.140
     port: 62000
@@ -15,4 +15,4 @@ proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 3 - 1128
+      - socks 3 - 1137
