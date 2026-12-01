@@ -4,14 +4,13 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 2 - 1148
+  - name: socks 4 - 1158
     type: socks5
-    server: 66.253.2.69
-    port: 62000
-    username: u_rb1dba2
-    password: l1tlrdx52v
+    server: 59.11.209.162
+    port: 1080
+    skip-cert-verify: true
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 2 - 1148
+      - socks 4 - 1158
