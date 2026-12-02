@@ -4,13 +4,13 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 4 - 1158
+  - name: socks 9 - 1139
     type: socks5
-    server: 59.11.209.162
-    port: 1080
+    server: 20.83.154.79
+    port: 7070
     skip-cert-verify: true
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 4 - 1158
+      - socks 9 - 1139
