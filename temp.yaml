@@ -4,13 +4,15 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 9 - 1139
+  - name: socks 7 - 1177
     type: socks5
-    server: 20.83.154.79
-    port: 7070
+    server: 202.155.99.222
+    port: 62000
     skip-cert-verify: true
+    username: gebHTLF6
+    password: APJ7RmY9
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 9 - 1139
+      - socks 7 - 1177
