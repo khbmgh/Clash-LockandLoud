@@ -4,15 +4,16 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 7 - 1177
-    type: socks5
-    server: 202.155.99.222
-    port: 62000
-    skip-cert-verify: true
-    username: gebHTLF6
-    password: APJ7RmY9
+  - name: vmess 195 - 1142
+    type: vmess
+    server: 169.197.142.22
+    port: 18000
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 7 - 1177
+      - vmess 195 - 1142
