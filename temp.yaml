@@ -4,18 +4,24 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 218 - 1155
+  - name: vmess 220 - 1180
     type: vmess
-    server: 38.91.100.69
-    port: 1270
+    server: 104.21.80.180
+    port: 443
     udp: true
     tls: true
-    servername: xmfhlpy.com
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    servername: vmess.lbw666.dpdns.org
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: vmess.lbw666.dpdns.org
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 218 - 1155
+      - vmess 220 - 1180
