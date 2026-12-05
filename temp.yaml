@@ -4,18 +4,15 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 198 - 1144
-    type: vmess
-    server: 38.22.17.64
-    port: 1270
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+  - name: socks 8 - 1152
+    type: socks5
+    server: 103.248.150.238
+    port: 42000
+    skip-cert-verify: true
+    username: tB4vN7qP
+    password: J5rM2xL9
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 198 - 1144
+      - socks 8 - 1152
