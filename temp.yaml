@@ -4,15 +4,24 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 1 - 1156
-    type: socks5
-    server: 47.242.19.215
-    port: 8899
-    skip-cert-verify: true
-    username: admin
-    password: admin
+  - name: vmess 213 - 1149
+    type: vmess
+    server: 104.21.57.84
+    port: 8443
+    udp: true
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /lMnsZUN4/
+      headers:
+        Host: v2ray1.dozapp.xyz
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 1 - 1156
+      - vmess 213 - 1149
