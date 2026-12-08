@@ -4,12 +4,15 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 1 - 1141
+  - name: socks 7 - 1179
     type: socks5
-    server: 5.255.113.177
-    port: 1080
+    server: 72.57.228.30
+    port: 62000
+    skip-cert-verify: true
+    username: UBXich0K
+    password: VvUAFi2E
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 1 - 1141
+      - socks 7 - 1179
