@@ -4,15 +4,25 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 7 - 1179
-    type: socks5
-    server: 72.57.228.30
-    port: 62000
-    skip-cert-verify: true
-    username: UBXich0K
-    password: VvUAFi2E
+  - name: vmess 233 - 1136
+    type: vmess
+    server: 104.18.0.1
+    port: 8443
+    udp: true
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /lMnsZUN4/
+      headers:
+        Host: v2ray1.dozapp.xyz
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 7 - 1179
+      - vmess 233 - 1136
