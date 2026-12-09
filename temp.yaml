@@ -4,15 +4,18 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 9 - 1167
-    type: socks5
-    server: 103.248.150.50
-    port: 42000
-    skip-cert-verify: true
-    username: paZFN3JA
-    password: EGJDy5Kg
+  - name: vmess 226 - 1205
+    type: vmess
+    server: 38.64.138.135
+    port: 1270
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 9 - 1167
+      - vmess 226 - 1205
