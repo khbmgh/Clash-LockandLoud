@@ -4,26 +4,21 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 234 - 1129
+  - name: vmess 237 - 1158
     type: vmess
-    server: 104.27.0.1
-    port: 8443
+    server: 154.83.2.156
+    port: 2086
     udp: true
-    tls: true
-    servername: v2ray1.dozapp.xyz
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
     network: ws
     ws-opts:
-      path: /lMnsZUN4/
+      path: /
       headers:
-        Host: v2ray1.dozapp.xyz
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+        Host: v205.19740822.xyz
+    uuid: 92373ed1-78a8-4cbe-aa06-54af1edd0471
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 234 - 1129
+      - vmess 237 - 1158
