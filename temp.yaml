@@ -4,21 +4,18 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 237 - 1158
+  - name: vmess 255 - 1163
     type: vmess
-    server: 154.83.2.156
-    port: 2086
+    server: 172.245.106.236
+    port: 23567
     udp: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: v205.19740822.xyz
-    uuid: 92373ed1-78a8-4cbe-aa06-54af1edd0471
+    tls: false
+    skip-cert-verify: false
+    uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 237 - 1158
+      - vmess 255 - 1163
