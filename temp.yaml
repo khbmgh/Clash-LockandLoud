@@ -4,23 +4,22 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 248 - 1147
+  - name: vmess 235 - 1160
     type: vmess
-    server: 172.64.154.200
+    server: 172.67.199.34
     port: 443
-    udp: true
     tls: true
-    servername: lg4.zhujicn2.com
+    skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /dongtaiwang.com
+      path: /
       headers:
-        Host: lg4.zhujicn2.com
-    uuid: a8030afd-812a-4afe-a766-9c76ff3eddd4
+        Host: us-lb.sshkit.org
+    uuid: 6fea1649-425b-4092-bf53-29792152c925
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 248 - 1147
+      - vmess 235 - 1160
