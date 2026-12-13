@@ -4,18 +4,23 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 255 - 1163
+  - name: vmess 248 - 1147
     type: vmess
-    server: 172.245.106.236
-    port: 23567
+    server: 172.64.154.200
+    port: 443
     udp: true
-    tls: false
-    skip-cert-verify: false
-    uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+    tls: true
+    servername: lg4.zhujicn2.com
+    network: ws
+    ws-opts:
+      path: /dongtaiwang.com
+      headers:
+        Host: lg4.zhujicn2.com
+    uuid: a8030afd-812a-4afe-a766-9c76ff3eddd4
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 255 - 1163
+      - vmess 248 - 1147
