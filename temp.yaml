@@ -4,22 +4,24 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 235 - 1160
+  - name: vmess 230 - 1149
     type: vmess
-    server: 172.67.199.34
+    server: 104.27.0.1
     port: 443
+    udp: true
     tls: true
+    servername: vmess.lbw666.dpdns.org
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /
+      path: /ws
       headers:
-        Host: us-lb.sshkit.org
-    uuid: 6fea1649-425b-4092-bf53-29792152c925
+        Host: vmess.lbw666.dpdns.org
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 235 - 1160
+      - vmess 230 - 1149
