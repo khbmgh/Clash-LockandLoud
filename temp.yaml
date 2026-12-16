@@ -4,16 +4,18 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 308 - 1240
+  - name: vmess 381 - 1368
     type: vmess
-    server: 38.91.107.49
-    port: 18000
+    server: 68.67.199.8
+    port: 1270
     udp: true
-    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    tls: true
+    servername: xmfhlpy.com
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 308 - 1240
+      - vmess 381 - 1368
