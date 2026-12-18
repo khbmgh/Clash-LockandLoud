@@ -4,9 +4,9 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 410 - 1524
+  - name: vmess 470 - 1578
     type: vmess
-    server: 173.232.182.33
+    server: 178.83.114.105
     port: 11371
     udp: true
     tls: true
@@ -18,4 +18,4 @@ proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 410 - 1524
+      - vmess 470 - 1578
