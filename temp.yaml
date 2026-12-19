@@ -4,21 +4,18 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 490 - 1597
+  - name: vmess 500 - 1605
     type: vmess
-    server: 104.19.46.233
-    port: 2086
+    server: 202.50.253.42
+    port: 11371
     udp: true
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: ip005.dtku47.xyz
-    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    tls: true
+    servername: xmfhlpy.com
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 490 - 1597
+      - vmess 500 - 1605
