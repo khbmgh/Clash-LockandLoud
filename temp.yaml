@@ -4,18 +4,16 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 500 - 1605
+  - name: vmess 500 - 1611
     type: vmess
-    server: 202.50.253.42
-    port: 11371
+    server: 169.197.142.22
+    port: 18000
     udp: true
-    tls: true
-    servername: xmfhlpy.com
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 500 - 1605
+      - vmess 500 - 1611
