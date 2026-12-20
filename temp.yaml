@@ -4,18 +4,26 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 500 - 1591
+  - name: vmess 500 - 1594
     type: vmess
-    server: 178.83.209.105
-    port: 11371
+    server: 104.17.0.1
+    port: 443
     udp: true
     tls: true
-    servername: xmfhlpy.com
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    servername: vmess.lbw666.dpdns.org
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws?ed=2048
+      headers:
+        Host: vmess.lbw666.dpdns.org
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 500 - 1591
+      - vmess 500 - 1594
