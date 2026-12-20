@@ -4,10 +4,10 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 500 - 1597
+  - name: vmess 500 - 1584
     type: vmess
-    server: 178.93.212.132
-    port: 11371
+    server: 185.164.175.62
+    port: 1270
     udp: true
     tls: true
     servername: xmfhlpy.com
@@ -18,4 +18,4 @@ proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 500 - 1597
+      - vmess 500 - 1584
