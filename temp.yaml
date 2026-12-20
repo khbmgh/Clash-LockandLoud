@@ -6,12 +6,11 @@ log-level: silent
 proxies:
   - name: vmess 500 - 1597
     type: vmess
-    server: 162.251.60.11
-    port: 1270
+    server: 178.93.212.132
+    port: 11371
     udp: true
     tls: true
     servername: xmfhlpy.com
-    client-fingerprint: chrome
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
