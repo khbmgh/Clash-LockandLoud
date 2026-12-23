@@ -4,14 +4,21 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 6 - 1609
-    type: socks5
-    server: 103.14.164.30
-    port: 42000
-    username: route164JIa2CBPxfy
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
+  - name: vmess 500 - 1598
+    type: vmess
+    server: 152.67.8.205
+    port: 80
+    udp: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 152.67.8.205
+    uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 6 - 1609
+      - vmess 500 - 1598
