@@ -6,18 +6,17 @@ log-level: silent
 proxies:
   - name: vmess 500 - 1594
     type: vmess
-    server: 104.21.80.180
-    port: 443
+    server: 45.15.170.237
+    port: 80
     udp: true
-    tls: true
-    servername: vmess.lbw666.dpdns.org
+    tls: false
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /ws
+      path: /vmess/
       headers:
-        Host: vmess.lbw666.dpdns.org
-    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+        host: ''
+    uuid: 820d4b4f-3357-4dc7-9381-6e5fd52b5f39
     alterId: 0
     cipher: auto
 proxy-groups:
