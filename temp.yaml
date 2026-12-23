@@ -4,19 +4,14 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 500 - 1600
-    type: vmess
-    server: 208.110.83.234
-    port: 1270
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    client-fingerprint: chrome
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+  - name: socks 6 - 1609
+    type: socks5
+    server: 103.14.164.30
+    port: 42000
+    username: route164JIa2CBPxfy
+    password: VAwyJQX0iKMJiyCw5UVK9wGH
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 500 - 1600
+      - socks 6 - 1609
