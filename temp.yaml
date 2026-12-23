@@ -4,23 +4,19 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 500 - 1594
+  - name: vmess 500 - 1600
     type: vmess
-    server: 45.15.170.237
-    port: 80
+    server: 208.110.83.234
+    port: 1270
     udp: true
-    tls: false
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /vmess/
-      headers:
-        host: ''
-    uuid: 820d4b4f-3357-4dc7-9381-6e5fd52b5f39
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 500 - 1594
+      - vmess 500 - 1600
