@@ -4,26 +4,24 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 500 - 1594
+  - name: vmess 500 - 1584
     type: vmess
-    server: 188.114.97.6
-    port: 8443
+    server: 188.114.96.2
+    port: 443
     udp: true
     tls: true
-    servername: v2ray1.dozapp.xyz
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
+    servername: www.windowsmsidownloads.com
+    skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /lMnsZUN4/
+      path: /truth
       headers:
-        Host: 188.114.97.6
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+        Host: www.windowsmsidownloads.com
+    uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
     alterId: 0
     cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 500 - 1594
+      - vmess 500 - 1584
