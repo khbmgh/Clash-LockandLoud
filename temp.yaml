@@ -4,21 +4,16 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 444 - 1544
-    type: vmess
-    server: 104.21.8.157
-    port: 2082
+  - name: socks 1 - 1487
+    type: socks5
+    server: 87.83.236.186
+    port: 62000
     udp: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: s1c.v2.v001sss.xyz
-    uuid: 112ac36f-3f53-4e26-8371-d25c028e1b9a
-    alterId: 0
-    cipher: auto
+    tls: false
+    username: ks8783236c597
+    password: -D3s0GRfhYcd9Z4vaBy04ina
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 444 - 1544
+      - socks 1 - 1487
