@@ -4,12 +4,18 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 2 - 1522
-    type: socks5
-    server: 183.106.215.208
-    port: 1080
+  - name: vmess 424 - 1516
+    type: vmess
+    server: 178.93.212.123
+    port: 11371
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 2 - 1522
+      - vmess 424 - 1516
