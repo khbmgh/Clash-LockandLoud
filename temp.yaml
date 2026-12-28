@@ -4,23 +4,13 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 423 - 1504
-    type: vmess
-    server: 104.25.0.1
-    port: 8443
-    udp: true
-    tls: true
-    servername: v2ray1.dozapp.xyz
-    network: ws
-    ws-opts:
-      path: /lMnsZUN4/
-      headers:
-        Host: 104.25.0.1
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-    alterId: 0
-    cipher: auto
+  - name: socks 2 - 1550
+    type: socks5
+    server: 57.128.231.218
+    port: 1007
+    skip-cert-verify: true
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 423 - 1504
+      - socks 2 - 1550
