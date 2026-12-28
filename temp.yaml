@@ -4,15 +4,23 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 3 - 1480
-    type: socks5
-    server: 103.248.150.66
-    port: 42000
+  - name: vmess 423 - 1504
+    type: vmess
+    server: 104.25.0.1
+    port: 8443
     udp: true
-    username: paZFN3JA
-    password: EGJDy5Kg
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    network: ws
+    ws-opts:
+      path: /lMnsZUN4/
+      headers:
+        Host: 104.25.0.1
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 3 - 1480
+      - vmess 423 - 1504
