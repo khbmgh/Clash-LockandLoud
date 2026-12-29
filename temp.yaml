@@ -4,13 +4,15 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 2 - 1550
+  - name: socks 4 - 1510
     type: socks5
-    server: 57.128.231.218
-    port: 1007
+    server: 221.133.22.195
+    port: 62000
     skip-cert-verify: true
+    username: KUs4xRXd
+    password: 480w0Yy4
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 2 - 1550
+      - socks 4 - 1510
