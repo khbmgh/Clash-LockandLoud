@@ -4,16 +4,15 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 6 - 1608
+  - name: socks 5 - 1603
     type: socks5
-    server: 87.83.236.186
-    port: 62000
-    udp: true
-    tls: false
-    username: ks8783236c597
-    password: -D3s0GRfhYcd9Z4vaBy04ina
+    server: 144.225.47.106
+    port: 42000
+    skip-cert-verify: true
+    username: DJy1T0dt
+    password: sZnD8GTz
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 6 - 1608
+      - socks 5 - 1603
