@@ -4,16 +4,23 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 2 - 1600
-    type: socks5
-    server: 87.83.236.186
-    port: 62000
+  - name: vmess 500 - 1591
+    type: vmess
+    server: AUSbEb7vTjqR13wy.v.3dns.vip
+    port: 443
     udp: true
-    tls: false
-    username: ks8783236c597
-    password: -D3s0GRfhYcd9Z4vaBy04ina
+    tls: true
+    servername: AUSbEb7vTjqR13wy.v.3dns.vip
+    network: ws
+    ws-opts:
+      path: /ws-vmess
+      headers:
+        Host: AUSbEb7vTjqR13wy.v.3dns.vip
+    uuid: 545a503ba94849b38105e6a0fbc493e8
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 2 - 1600
+      - vmess 500 - 1591
