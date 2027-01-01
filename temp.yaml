@@ -4,19 +4,16 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: vmess 500 - 1579
-    type: vmess
-    server: 82.152.192.52
-    port: 1270
+  - name: socks 2 - 1600
+    type: socks5
+    server: 87.83.236.186
+    port: 62000
     udp: true
-    tls: true
-    servername: xmfhlpy.com
-    client-fingerprint: chrome
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+    tls: false
+    username: ks8783236c597
+    password: -D3s0GRfhYcd9Z4vaBy04ina
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - vmess 500 - 1579
+      - socks 2 - 1600
