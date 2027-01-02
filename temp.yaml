@@ -4,14 +4,18 @@ allow-lan: false
 mode: global
 log-level: silent
 proxies:
-  - name: socks 1 - 1549
-    type: socks5
-    server: 221.133.22.195
-    port: 62000
-    username: KUs4xRXd
-    password: 480w0Yy4
+  - name: vmess 469 - 1568
+    type: vmess
+    server: 45.43.192.53
+    port: 1270
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
 proxy-groups:
   - name: GLOBAL
     type: select
     proxies:
-      - socks 1 - 1549
+      - vmess 469 - 1568
